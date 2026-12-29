@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Temvorn Labs">
+<title>Temvorn Labs</title>
+<defs><linearGradient id="tlf" gradientUnits="userSpaceOnUse" x1="-13.5" y1="-4" x2="13.5" y2="4"><stop offset="0" stop-color="#3F8990"/><stop offset="0.5" stop-color="#2A6670"/><stop offset="1" stop-color="#1F2C36"/></linearGradient></defs>
+<rect width="32" height="32" rx="5" fill="#FFFFFF"/>
+<path transform="translate(16 16)" d="M0 0C3.29 -3.29 4.79 -5.1 7.78 -5.1C10.55 -5.1 12.6 -2.85 12.6 0C12.6 2.85 10.55 5.1 7.78 5.1C4.79 5.1 3.29 3.29 0 0C-3.29 -3.29 -4.79 -5.1 -7.78 -5.1C-10.55 -5.1 -12.6 -2.85 -12.6 0C-12.6 2.85 -10.55 5.1 -7.78 5.1C-4.79 5.1 -3.29 3.29 0 0Z" fill="none" stroke="url(#tlf)" stroke-width="1.8" stroke-linejoin="round"/>
+<g fill="#1F2C36"><path d="M12 4H20V5.2H16.7V13.13H15.3V5.2H12Z"/><path d="M15.3 18.87H16.7V26.8H20V28H15.3Z"/></g>
+</svg>

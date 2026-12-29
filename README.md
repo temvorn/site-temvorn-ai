@@ -13,7 +13,8 @@ The Temvorn website (www.temvorn.ai) as plain files.
 | `docs/assets/css/site.css` | The one stylesheet. All colours are in two token blocks at the top |
 | `docs/assets/js/site.js` | The menu button on narrow screens. Nothing else |
 | `docs/assets/fonts/` | Inter, Source Serif 4, IBM Plex Mono (SIL Open Font License; the licence texts sit beside them) |
-| `docs/assets/img/` | The share picture and the touch icon |
+| `docs/favicon.svg`, `docs/favicon-labs.svg` | The tab icons: Temvorn (home, not-found) and Temvorn Labs |
+| `docs/assets/img/` | The share picture and the two touch icons (Temvorn, Temvorn Labs) |
 | `docs/CNAME` | The served name |
 | `gate/check-site.py` | The check to run before every commit |
 | `ci/` | The improvement queue |
